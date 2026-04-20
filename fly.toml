@@ -1,6 +1,6 @@
 # Fly.io app names are globally unique — pick your own
-app = "my-hermes"
-primary_region = "sjc"
+app = "hermes-mattford-ab01d8"
+primary_region = "lhr"
 
 [build]
   dockerfile = "Dockerfile"

@@ -6,6 +6,7 @@
 # commands like `hermes setup` and `hermes doctor` fail with "executable not
 # found". This shim activates the venv and drops to the hermes user so those
 # commands work from a plain SSH session.
+USER root
 RUN printf '#!/bin/sh\nexec gosu hermes /opt/hermes/.venv/bin/hermes "$@"\n' \
         > /usr/local/bin/hermes && \
     chmod +x /usr/local/bin/hermes
